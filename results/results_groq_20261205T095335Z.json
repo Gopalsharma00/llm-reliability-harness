@@ -1,0 +1,2617 @@
+{
+  "generated_at": "2026-12-05T09:46:22.962007+00:00",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "mock": false,
+  "similarity_backend": "sentence-transformers",
+  "task_count": 50,
+  "modes": {
+    "baseline": {
+      "metrics": {
+        "total_tasks": 50,
+        "success_count": 48,
+        "success_rate": 0.96,
+        "avg_reliability": 0.97,
+        "initial_failures": 2,
+        "recovered_count": 0,
+        "recovery_rate": 0.0,
+        "avg_retries": 0.0,
+        "avg_latency_ms": 1563.7181197200243,
+        "cache_hits": 0,
+        "cache_hit_rate": 0.0,
+        "avg_cached_latency_ms": null,
+        "avg_live_latency_ms": 1563.7181197200243
+      },
+      "categories": {
+        "arithmetic": {
+          "total": 12,
+          "success_rate": 1.0,
+          "avg_reliability": 1.0,
+          "recovered": 0
+        },
+        "code_generation": {
+          "total": 10,
+          "success_rate": 1.0,
+          "avg_reliability": 1.0,
+          "recovered": 0
+        },
+        "factual_qa": {
+          "total": 10,
+          "success_rate": 0.9,
+          "avg_reliability": 0.9,
+          "recovered": 0
+        },
+        "instruction_following": {
+          "total": 9,
+          "success_rate": 1.0,
+          "avg_reliability": 1.0,
+          "recovered": 0
+        },
+        "summarization": {
+          "total": 9,
+          "success_rate": 0.8888888888888888,
+          "avg_reliability": 0.9444444444444444,
+          "recovered": 0
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "fq01",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 695.7772099999602,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq02",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 529.8763810001219,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq03",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 481.642809999812,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq04",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 509.8193250000804,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq05",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 547.7891189998445,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq06",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 707.7315320002526,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq07",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 517.4822490002953,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq08",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": false,
+          "first_attempt_passed": false,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.0,
+          "latency_ms": 564.750412000194,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 0.0,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['da Vinci']"
+              ]
+            }
+          ]
+        },
+        {
+          "task_id": "fq09",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 570.7896899998559,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq10",
+          "category": "factual_qa",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 523.1159499999194,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar01",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 640.3324140001132,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar02",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 570.7904010000675,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar03",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 833.6050709999654,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar04",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 407.7509829999144,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar05",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 494.73352699988027,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar06",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 563.3015680000426,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar07",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 511.3576029998512,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar08",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 463.4702810003546,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar09",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 369.3587560001106,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar10",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 664.7710510001161,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar11",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 359.2602270000498,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar12",
+          "category": "arithmetic",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 408.85443799970744,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg01",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 505.59764299987364,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg02",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 595.3567009996732,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg03",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 684.2347870001504,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg04",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 539.555959000154,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg05",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 745.0764790000903,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg06",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 686.2619580001592,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg07",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 478.28261999984534,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg08",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 411.51354700014053,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg09",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3132.041767999908,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg10",
+          "category": "code_generation",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3021.513056999993,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm01",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3011.1474579998685,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm02",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3153.5899709997466,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm03",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": false,
+          "first_attempt_passed": false,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.5,
+          "latency_ms": 3015.0220600003195,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['pollination']"
+              ]
+            }
+          ]
+        },
+        {
+          "task_id": "sm04",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 2994.7481890003473,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm05",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3197.345433999999,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm06",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3393.4897080002884,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm07",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3053.0500919999213,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm08",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 2962.5445340002443,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm09",
+          "category": "summarization",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3139.115239000148,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if01",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 2908.2688609996694,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if02",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 2929.6833719999995,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if03",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3405.6277250001585,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if04",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3035.3120340000714,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if05",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3020.424304000244,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if06",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 2997.7277589996447,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if07",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3162.8596750001634,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if08",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3279.7914719999426,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if09",
+          "category": "instruction_following",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 2790.3625819999434,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        }
+      ]
+    },
+    "harness": {
+      "metrics": {
+        "total_tasks": 50,
+        "success_count": 49,
+        "success_rate": 0.98,
+        "avg_reliability": 0.9472804858088493,
+        "initial_failures": 7,
+        "recovered_count": 6,
+        "recovery_rate": 0.8571428571428571,
+        "avg_retries": 0.18,
+        "avg_latency_ms": 6878.1819310000255,
+        "cache_hits": 0,
+        "cache_hit_rate": 0.0,
+        "avg_cached_latency_ms": null,
+        "avg_live_latency_ms": 6878.1819310000255
+      },
+      "categories": {
+        "arithmetic": {
+          "total": 12,
+          "success_rate": 1.0,
+          "avg_reliability": 1.0,
+          "recovered": 0
+        },
+        "code_generation": {
+          "total": 10,
+          "success_rate": 1.0,
+          "avg_reliability": 0.9793686378002168,
+          "recovered": 3
+        },
+        "factual_qa": {
+          "total": 10,
+          "success_rate": 0.9,
+          "avg_reliability": 0.871506471335888,
+          "recovered": 0
+        },
+        "instruction_following": {
+          "total": 9,
+          "success_rate": 1.0,
+          "avg_reliability": 0.9623813715245989,
+          "recovered": 0
+        },
+        "summarization": {
+          "total": 9,
+          "success_rate": 1.0,
+          "avg_reliability": 0.9104267617066701,
+          "recovered": 3
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "fq01",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9086715698242187,
+          "latency_ms": 5635.330152999813,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.6955718994140625,
+              "critic_score": 1.0,
+              "reliability": 0.9086715698242187,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq02",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8833489775657654,
+          "latency_ms": 5898.790570000074,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.6111632585525513,
+              "critic_score": 1.0,
+              "reliability": 0.8833489775657654,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq03",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6096.077628999865,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq04",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8857251465320587,
+          "latency_ms": 5916.810139999598,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.619083821773529,
+              "critic_score": 1.0,
+              "reliability": 0.8857251465320587,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq05",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8455187171697617,
+          "latency_ms": 5895.8130529999835,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.4850623905658722,
+              "critic_score": 1.0,
+              "reliability": 0.8455187171697617,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq06",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5685.218885000268,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq07",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8937011778354644,
+          "latency_ms": 5761.78857900004,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.6456705927848816,
+              "critic_score": 1.0,
+              "reliability": 0.8937011778354644,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq08",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": false,
+          "first_attempt_passed": false,
+          "recovered": false,
+          "attempts": 4,
+          "retries_used": 3,
+          "final_score": 0.44717785716056824,
+          "latency_ms": 23189.68258599989,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.0,
+              "similarity": 0.6755374670028687,
+              "critic_score": 1.0,
+              "reliability": 0.4526612401008606,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['da Vinci']"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 0.0,
+              "similarity": 0.6572595238685608,
+              "critic_score": 1.0,
+              "reliability": 0.44717785716056824,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['da Vinci']"
+              ]
+            },
+            {
+              "attempt": 3,
+              "validation_score": 0.0,
+              "similarity": 0.6572595238685608,
+              "critic_score": 1.0,
+              "reliability": 0.44717785716056824,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['da Vinci']"
+              ]
+            },
+            {
+              "attempt": 4,
+              "validation_score": 0.0,
+              "similarity": 0.6572595238685608,
+              "critic_score": 1.0,
+              "reliability": 0.44717785716056824,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['da Vinci']"
+              ]
+            }
+          ]
+        },
+        {
+          "task_id": "fq09",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8509212672710419,
+          "latency_ms": 6056.651570000213,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.5030708909034729,
+              "critic_score": 1.0,
+              "reliability": 0.8509212672710419,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "fq10",
+          "category": "factual_qa",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5797.801807999804,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar01",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5759.805153999878,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar02",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5897.893996000221,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar03",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5618.796431000192,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar04",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5832.328667999718,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar05",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5756.675157000245,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar06",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5784.164541999871,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar07",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5698.366656000417,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar08",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5647.256391000155,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar09",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6002.114315000199,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar10",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5705.926426000133,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar11",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5728.885504000118,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "ar12",
+          "category": "arithmetic",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5912.061177000396,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg01",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5882.003740000073,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg02",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9806683182716369,
+          "latency_ms": 6304.236437000327,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.9355610609054565,
+              "critic_score": 1.0,
+              "reliability": 0.9806683182716369,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg03",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9897348284721375,
+          "latency_ms": 5758.383350000258,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.9657827615737915,
+              "critic_score": 1.0,
+              "reliability": 0.9897348284721375,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg04",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9670938909053802,
+          "latency_ms": 12416.016098,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.8342350721359253,
+              "critic_score": 1.0,
+              "reliability": 0.7252705216407775,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 1.0,
+              "similarity": 0.8903129696846008,
+              "critic_score": 1.0,
+              "reliability": 0.9670938909053802,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg05",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9736049890518188,
+          "latency_ms": 11896.679879000203,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.8966522216796875,
+              "critic_score": 1.0,
+              "reliability": 0.7439956665039062,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 1.0,
+              "similarity": 0.9120166301727295,
+              "critic_score": 1.0,
+              "reliability": 0.9736049890518188,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg06",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9968741178512573,
+          "latency_ms": 5900.105832999998,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.9895803928375244,
+              "critic_score": 1.0,
+              "reliability": 0.9968741178512573,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg07",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9870176255702973,
+          "latency_ms": 6128.604948999964,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.9567254185676575,
+              "critic_score": 1.0,
+              "reliability": 0.9870176255702973,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg08",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.957171094417572,
+          "latency_ms": 5958.537360999799,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.8572369813919067,
+              "critic_score": 1.0,
+              "reliability": 0.957171094417572,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg09",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9612828135490418,
+          "latency_ms": 6084.605382000063,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.0,
+              "similarity": 0.0,
+              "critic_score": null,
+              "reliability": 0.0,
+              "passed": false,
+              "errors": [
+                "provider error: HTTPError: 400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 1.0,
+              "similarity": 0.8709427118301392,
+              "critic_score": 1.0,
+              "reliability": 0.9612828135490418,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "cg10",
+          "category": "code_generation",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9802386999130249,
+          "latency_ms": 3699.637478000568,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.934128999710083,
+              "critic_score": 1.0,
+              "reliability": 0.9802386999130249,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm01",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9572617173194885,
+          "latency_ms": 5905.493033999846,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.8575390577316284,
+              "critic_score": 1.0,
+              "reliability": 0.9572617173194885,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm02",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.8983524680137634,
+          "latency_ms": 12301.405634999355,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.6866648197174072,
+              "critic_score": 1.0,
+              "reliability": 0.6809994459152222,
+              "passed": false,
+              "errors": [
+                "response too long: 26 words, maximum 25"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 1.0,
+              "similarity": 0.6611748933792114,
+              "critic_score": 1.0,
+              "reliability": 0.8983524680137634,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm03",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9752332866191864,
+          "latency_ms": 11888.155271999949,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.9200369119644165,
+              "critic_score": 1.0,
+              "reliability": 0.751011073589325,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['pollination']"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 1.0,
+              "similarity": 0.9174442887306213,
+              "critic_score": 1.0,
+              "reliability": 0.9752332866191864,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm04",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8378284454345704,
+          "latency_ms": 6010.610188999635,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.8760948181152344,
+              "critic_score": 0.5,
+              "reliability": 0.8378284454345704,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm05",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.926337206363678,
+          "latency_ms": 6408.988222000062,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.7544573545455933,
+              "critic_score": 1.0,
+              "reliability": 0.926337206363678,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm06",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8690851926803589,
+          "latency_ms": 6234.748524999759,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.7302839756011963,
+              "critic_score": 0.8,
+              "reliability": 0.8690851926803589,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm07",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9012732326984405,
+          "latency_ms": 6489.446289999705,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.6709107756614685,
+              "critic_score": 1.0,
+              "reliability": 0.9012732326984405,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm08",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9266880035400391,
+          "latency_ms": 6071.746823000012,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.7556266784667969,
+              "critic_score": 1.0,
+              "reliability": 0.9266880035400391,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "sm09",
+          "category": "summarization",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9017813026905059,
+          "latency_ms": 13072.019780000119,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.8062107563018799,
+              "critic_score": 1.0,
+              "reliability": 0.7168632268905639,
+              "passed": false,
+              "errors": [
+                "response is missing required text: ['eruption']"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 1.0,
+              "similarity": 0.8392710089683533,
+              "critic_score": 0.8,
+              "reliability": 0.9017813026905059,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if01",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5715.219786000034,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if02",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5971.484001000135,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if03",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8896764874458313,
+          "latency_ms": 6207.299312000032,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.632254958152771,
+              "critic_score": 1.0,
+              "reliability": 0.8896764874458313,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if04",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6094.0104880000945,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if05",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6136.425691000113,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if06",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5996.893235000243,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if07",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5828.56520300038,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if08",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.7717558562755584,
+          "latency_ms": 6260.925368999779,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 0.4058528542518616,
+              "critic_score": 0.8,
+              "reliability": 0.7717558562755584,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "if09",
+          "category": "instruction_following",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6008.609797999725,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

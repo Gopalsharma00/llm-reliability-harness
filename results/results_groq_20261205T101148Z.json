@@ -1,0 +1,1986 @@
+{
+  "generated_at": "2026-12-05T10:06:42.549867+00:00",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "mock": false,
+  "similarity_backend": "sentence-transformers",
+  "task_count": 40,
+  "modes": {
+    "baseline": {
+      "metrics": {
+        "total_tasks": 40,
+        "success_count": 39,
+        "success_rate": 0.975,
+        "avg_reliability": 0.975,
+        "initial_failures": 1,
+        "recovered_count": 0,
+        "recovery_rate": 0.0,
+        "avg_retries": 0.0,
+        "avg_latency_ms": 1415.2829250499976,
+        "cache_hits": 0,
+        "cache_hit_rate": 0.0,
+        "avg_cached_latency_ms": null,
+        "avg_live_latency_ms": 1415.2829250499976
+      },
+      "categories": {
+        "gsm8k": {
+          "total": 40,
+          "success_rate": 0.975,
+          "avg_reliability": 0.975,
+          "recovered": 0
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "gsm8k-001",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 752.118892999988,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-002",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 741.2773679999987,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-003",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 1009.0014150000002,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-004",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 815.7690990000219,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-005",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 710.531498000023,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-006",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 1031.9342399999982,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-007",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 813.534197000024,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-008",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 1171.61684499996,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-009",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 1010.6052090000048,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-010",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 645.916757000009,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-011",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 874.590282999975,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-012",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 570.397545999981,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-013",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": false,
+          "first_attempt_passed": false,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.0,
+          "latency_ms": 1091.0606509999639,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 0.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 0.0,
+              "passed": false,
+              "errors": [
+                "numeric answer [12.0] does not match expected 13.0"
+              ]
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-014",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 1083.887064999999,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-015",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 713.6687819999565,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-016",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 758.6578979999672,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-017",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 854.7068899999886,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-018",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 858.618564999972,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-019",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 642.085652999981,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-020",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 944.570509000016,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-021",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 1193.2898809999983,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-022",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 797.8513929999735,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-023",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 567.7883739999743,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-024",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 776.519889000042,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-025",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 728.105998999979,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-026",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 829.7565110000278,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-027",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 802.2151760000042,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-028",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 721.8884270000103,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-029",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 526.7868370000315,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-030",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 891.5492799999925,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-031",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3111.2364990000287,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-032",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3139.5662360000074,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-033",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3070.576174999985,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-034",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3063.33656999999,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-035",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3086.6819629999895,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-036",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3081.7254120000257,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-037",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3127.1129240000164,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-038",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3495.104419000029,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-039",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3220.4838419999646,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-040",
+          "category": "gsm8k",
+          "mode": "baseline",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 3285.1918320000095,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": null,
+              "critic_score": null,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        }
+      ]
+    },
+    "harness": {
+      "metrics": {
+        "total_tasks": 40,
+        "success_count": 40,
+        "success_rate": 1.0,
+        "avg_reliability": 1.0,
+        "initial_failures": 0,
+        "recovered_count": 0,
+        "recovery_rate": 0.0,
+        "avg_retries": 0.0,
+        "avg_latency_ms": 6166.507420099993,
+        "cache_hits": 0,
+        "cache_hit_rate": 0.0,
+        "avg_cached_latency_ms": null,
+        "avg_live_latency_ms": 6166.507420099993
+      },
+      "categories": {
+        "gsm8k": {
+          "total": 40,
+          "success_rate": 1.0,
+          "avg_reliability": 1.0,
+          "recovered": 0
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "gsm8k-001",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5915.980473000047,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-002",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5917.285591999985,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-003",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6651.342872999976,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-004",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6075.964348000014,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-005",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6133.135789999983,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-006",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6065.529001000015,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-007",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6172.170215999927,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-008",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6732.216721999976,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-009",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6235.419690999947,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-010",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5888.78179400001,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-011",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6288.087998999913,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-012",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5822.5855889998,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-013",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6534.713972999953,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-014",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6600.472147999994,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-015",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5886.983267000005,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-016",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5877.031052999996,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-017",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6340.799834999984,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-018",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5985.440500000095,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-019",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6204.702753999982,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-020",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6112.996213000088,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-021",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6298.861102000046,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-022",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6443.927661000089,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-023",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6278.347975999964,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-024",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6084.572374999993,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-025",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5839.540901999953,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-026",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6213.961088000019,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-027",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5919.469555999967,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-028",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6142.559529000096,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-029",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5757.417188999966,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-030",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6069.674827999961,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-031",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5926.029680999932,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-032",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6652.006498999867,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-033",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6090.641013999971,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-034",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5915.615616000082,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-035",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6004.530854000109,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-036",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 5978.618541999936,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-037",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6277.125884000043,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-038",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6386.191102999987,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-039",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6372.665362000021,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        },
+        {
+          "task_id": "gsm8k-040",
+          "category": "gsm8k",
+          "mode": "harness",
+          "passed": true,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 1.0,
+          "latency_ms": 6566.900212000064,
+          "cache_hit": false,
+          "attempts_detail": [
+            {
+              "attempt": 1,
+              "validation_score": 1.0,
+              "similarity": 1.0,
+              "critic_score": 1.0,
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

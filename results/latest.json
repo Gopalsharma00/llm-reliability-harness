@@ -1,25 +1,26 @@
 {
-  "generated_at": "2026-12-05T07:40:27.959459+00:00",
+  "generated_at": "2026-12-05T10:12:29.061439+00:00",
   "provider": "groq",
+  "model": "openai/gpt-oss-120b",
   "mock": false,
-  "similarity_backend": "tfidf",
+  "similarity_backend": "sentence-transformers",
   "task_count": 50,
   "modes": {
     "baseline": {
       "metrics": {
         "total_tasks": 50,
-        "success_count": 47,
-        "success_rate": 0.94,
-        "avg_reliability": 0.96,
-        "initial_failures": 3,
+        "success_count": 39,
+        "success_rate": 0.78,
+        "avg_reliability": 0.88,
+        "initial_failures": 11,
         "recovered_count": 0,
         "recovery_rate": 0.0,
         "avg_retries": 0.0,
-        "avg_latency_ms": 1563.2238019400022,
+        "avg_latency_ms": 2008.9105308999979,
         "cache_hits": 0,
         "cache_hit_rate": 0.0,
         "avg_cached_latency_ms": null,
-        "avg_live_latency_ms": 1563.2238019400022
+        "avg_live_latency_ms": 2008.9105308999979
       },
       "categories": {
         "arithmetic": {
@@ -30,8 +31,8 @@
         },
         "code_generation": {
           "total": 10,
-          "success_rate": 1.0,
-          "avg_reliability": 1.0,
+          "success_rate": 0.0,
+          "avg_reliability": 0.5,
           "recovered": 0
         },
         "factual_qa": {
@@ -48,8 +49,8 @@
         },
         "summarization": {
           "total": 9,
-          "success_rate": 0.7777777777777778,
-          "avg_reliability": 0.8888888888888888,
+          "success_rate": 1.0,
+          "avg_reliability": 1.0,
           "recovered": 0
         }
       },
@@ -64,7 +65,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 657.9859339999956,
+          "latency_ms": 687.9277570000113,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -88,7 +89,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 410.5885970000003,
+          "latency_ms": 598.2057700000496,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -112,7 +113,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 518.0047470000062,
+          "latency_ms": 631.7825249999487,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -136,7 +137,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 570.692047999998,
+          "latency_ms": 764.4985150000139,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -160,7 +161,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 409.97074900000996,
+          "latency_ms": 646.4066810000304,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -184,7 +185,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 547.7281659999989,
+          "latency_ms": 599.7252490000164,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -208,7 +209,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 466.23375199999373,
+          "latency_ms": 771.2930429999005,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -232,7 +233,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 0.0,
-          "latency_ms": 552.4584020000134,
+          "latency_ms": 774.8665110000275,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -258,7 +259,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 737.340402000001,
+          "latency_ms": 817.8554369999347,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -282,7 +283,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 593.0069750000087,
+          "latency_ms": 658.4424579999677,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -306,7 +307,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 471.21876200000656,
+          "latency_ms": 633.9282320000166,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -330,7 +331,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 469.56224400000224,
+          "latency_ms": 450.3970709999976,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -354,7 +355,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 555.9519310000098,
+          "latency_ms": 395.8733099999563,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -378,7 +379,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 632.2910080000099,
+          "latency_ms": 545.377282000004,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -402,7 +403,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 540.2766800000052,
+          "latency_ms": 558.5031519999575,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -426,7 +427,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 442.5529229999938,
+          "latency_ms": 558.3966919999739,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -450,7 +451,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 496.2250130000143,
+          "latency_ms": 570.9103950000554,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -474,7 +475,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 522.2931799999913,
+          "latency_ms": 667.0584359999339,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -498,7 +499,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 631.9802520000053,
+          "latency_ms": 665.0694140000724,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -522,7 +523,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 757.4545629999818,
+          "latency_ms": 581.1391820000154,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -546,7 +547,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 600.6241899999907,
+          "latency_ms": 3097.957378999922,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -570,7 +571,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 675.5855070000223,
+          "latency_ms": 3035.488676,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -588,23 +589,25 @@
           "task_id": "cg01",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 559.6025959999906,
+          "final_score": 0.5,
+          "latency_ms": 3098.7640189999865,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -612,23 +615,25 @@
           "task_id": "cg02",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 563.9169080000102,
+          "final_score": 0.5,
+          "latency_ms": 2925.877048000075,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -636,23 +641,25 @@
           "task_id": "cg03",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 607.5178969999797,
+          "final_score": 0.5,
+          "latency_ms": 3084.396225999967,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -660,23 +667,25 @@
           "task_id": "cg04",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 635.2876810000225,
+          "final_score": 0.5,
+          "latency_ms": 3231.2870900000235,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -684,23 +693,25 @@
           "task_id": "cg05",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 434.7468640000045,
+          "final_score": 0.5,
+          "latency_ms": 912.6689469999292,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -708,23 +719,25 @@
           "task_id": "cg06",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 608.947354999998,
+          "final_score": 0.5,
+          "latency_ms": 3315.634857999953,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -732,23 +745,25 @@
           "task_id": "cg07",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 636.6236579999907,
+          "final_score": 0.5,
+          "latency_ms": 3090.071936000072,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -756,23 +771,25 @@
           "task_id": "cg08",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 538.0302749999828,
+          "final_score": 0.5,
+          "latency_ms": 3008.9816619999965,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -780,23 +797,25 @@
           "task_id": "cg09",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 3008.644047999979,
+          "final_score": 0.5,
+          "latency_ms": 3107.939084999998,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -804,23 +823,25 @@
           "task_id": "cg10",
           "category": "code_generation",
           "mode": "baseline",
-          "passed": true,
-          "first_attempt_passed": true,
+          "passed": false,
+          "first_attempt_passed": false,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 3030.7487899999896,
+          "final_score": 0.5,
+          "latency_ms": 2958.185288999971,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
+              "validation_score": 0.5,
               "similarity": null,
               "critic_score": null,
-              "reliability": 1.0,
-              "passed": true,
-              "errors": []
+              "reliability": 0.5,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
             }
           ]
         },
@@ -834,7 +855,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3069.4643090000113,
+          "latency_ms": 3259.2918789999885,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -852,25 +873,23 @@
           "task_id": "sm02",
           "category": "summarization",
           "mode": "baseline",
-          "passed": false,
-          "first_attempt_passed": false,
+          "passed": true,
+          "first_attempt_passed": true,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.5,
-          "latency_ms": 3193.994822000008,
+          "final_score": 1.0,
+          "latency_ms": 3258.1461409999974,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 0.5,
+              "validation_score": 1.0,
               "similarity": null,
               "critic_score": null,
-              "reliability": 0.5,
-              "passed": false,
-              "errors": [
-                "response is missing required text: ['evaporation']"
-              ]
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
             }
           ]
         },
@@ -878,25 +897,23 @@
           "task_id": "sm03",
           "category": "summarization",
           "mode": "baseline",
-          "passed": false,
-          "first_attempt_passed": false,
+          "passed": true,
+          "first_attempt_passed": true,
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.5,
-          "latency_ms": 3145.246859999986,
+          "final_score": 1.0,
+          "latency_ms": 3060.9576430000516,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 0.5,
+              "validation_score": 1.0,
               "similarity": null,
               "critic_score": null,
-              "reliability": 0.5,
-              "passed": false,
-              "errors": [
-                "response is missing required text: ['pollination']"
-              ]
+              "reliability": 1.0,
+              "passed": true,
+              "errors": []
             }
           ]
         },
@@ -910,7 +927,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3012.0315880000135,
+          "latency_ms": 3056.5062489999946,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -934,7 +951,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3309.9174630000052,
+          "latency_ms": 3133.3911870000293,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -958,7 +975,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3205.3725370000166,
+          "latency_ms": 835.6136930000275,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -982,7 +999,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3089.587793999982,
+          "latency_ms": 3161.0306089999085,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1006,7 +1023,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3027.395962000014,
+          "latency_ms": 3027.607499000055,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1030,7 +1047,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3187.9417780000094,
+          "latency_ms": 3124.001959999987,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1054,7 +1071,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 2937.0663959999774,
+          "latency_ms": 3023.4102050000047,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1078,7 +1095,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3061.979764,
+          "latency_ms": 2890.3705000000173,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1102,7 +1119,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3117.205397999982,
+          "latency_ms": 3184.148311000058,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1126,7 +1143,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 2923.4484750000147,
+          "latency_ms": 2990.9202210000103,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1150,7 +1167,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3105.823808000025,
+          "latency_ms": 2973.1624759999704,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1174,7 +1191,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 2941.8959410000125,
+          "latency_ms": 2961.110064999957,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1198,7 +1215,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3024.2189900000085,
+          "latency_ms": 3078.1591050000543,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1222,7 +1239,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 3075.1132070000153,
+          "latency_ms": 2991.4470910000546,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1246,7 +1263,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 2849.392908000027,
+          "latency_ms": 2991.3423839999496,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1267,16 +1284,16 @@
         "total_tasks": 50,
         "success_count": 50,
         "success_rate": 1.0,
-        "avg_reliability": 0.9057957464343177,
-        "initial_failures": 4,
-        "recovered_count": 4,
+        "avg_reliability": 0.9526382946968078,
+        "initial_failures": 11,
+        "recovered_count": 11,
         "recovery_rate": 1.0,
-        "avg_retries": 0.14,
-        "avg_latency_ms": 6717.747215279998,
+        "avg_retries": 0.22,
+        "avg_latency_ms": 7680.610257380013,
         "cache_hits": 0,
         "cache_hit_rate": 0.0,
         "avg_cached_latency_ms": null,
-        "avg_live_latency_ms": 6717.747215279998
+        "avg_live_latency_ms": 7680.610257380013
       },
       "categories": {
         "arithmetic": {
@@ -1288,26 +1305,26 @@
         "code_generation": {
           "total": 10,
           "success_rate": 1.0,
-          "avg_reliability": 0.9137777509901899,
-          "recovered": 1
+          "avg_reliability": 0.9847948038578034,
+          "recovered": 10
         },
         "factual_qa": {
           "total": 10,
           "success_rate": 1.0,
-          "avg_reliability": 0.8711576892384943,
+          "avg_reliability": 0.9189971956610681,
           "recovered": 1
         },
         "instruction_following": {
           "total": 9,
           "success_rate": 1.0,
-          "avg_reliability": 0.93900824651895,
+          "avg_reliability": 0.9342486570278804,
           "recovered": 0
         },
         "summarization": {
           "total": 9,
           "success_rate": 1.0,
-          "avg_reliability": 0.7765954111953879,
-          "recovered": 2
+          "avg_reliability": 0.9095285362667508,
+          "recovered": 0
         }
       },
       "tasks": [
@@ -1320,16 +1337,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7909648193351159,
-          "latency_ms": 3436.147740000024,
+          "final_score": 0.9086715698242187,
+          "latency_ms": 6019.2863869999655,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.3032160644503863,
+              "similarity": 0.6955718994140625,
               "critic_score": 1.0,
-              "reliability": 0.7909648193351159,
+              "reliability": 0.9086715698242187,
               "passed": true,
               "errors": []
             }
@@ -1344,16 +1361,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.8005527229983778,
-          "latency_ms": 6123.573407999998,
+          "final_score": 0.885641586780548,
+          "latency_ms": 6220.163505999949,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.33517574332792605,
+              "similarity": 0.6188052892684937,
               "critic_score": 1.0,
-              "reliability": 0.8005527229983778,
+              "reliability": 0.885641586780548,
               "passed": true,
               "errors": []
             }
@@ -1369,7 +1386,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5914.59668600001,
+          "latency_ms": 6079.458656999918,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1392,16 +1409,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7603584026754747,
-          "latency_ms": 5721.463498999981,
+          "final_score": 0.8480632394552231,
+          "latency_ms": 6304.854959999943,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.20119467558491574,
+              "similarity": 0.4935441315174103,
               "critic_score": 1.0,
-              "reliability": 0.7603584026754747,
+              "reliability": 0.8480632394552231,
               "passed": true,
               "errors": []
             }
@@ -1416,16 +1433,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.8382264129492629,
-          "latency_ms": 5812.724586000002,
+          "final_score": 0.8402510821819306,
+          "latency_ms": 6054.645264000101,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.46075470983087624,
+              "similarity": 0.4675036072731018,
               "critic_score": 1.0,
-              "reliability": 0.8382264129492629,
+              "reliability": 0.8402510821819306,
               "passed": true,
               "errors": []
             }
@@ -1441,7 +1458,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5772.422341999999,
+          "latency_ms": 6245.706574999986,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1464,16 +1481,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7779093979720487,
-          "latency_ms": 5689.350019000045,
+          "final_score": 0.8538075745105743,
+          "latency_ms": 6103.7587920001215,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.2596979932401624,
+              "similarity": 0.5126919150352478,
               "critic_score": 1.0,
-              "reliability": 0.7779093979720487,
+              "reliability": 0.8538075745105743,
               "passed": true,
               "errors": []
             }
@@ -1486,18 +1503,18 @@
           "passed": true,
           "first_attempt_passed": false,
           "recovered": true,
-          "attempts": 3,
-          "retries_used": 2,
-          "final_score": 1.0,
-          "latency_ms": 18227.544943999932,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9905200362205505,
+          "latency_ms": 12676.238500000069,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 0.0,
-              "similarity": 0.44943641652398214,
+              "similarity": 0.6826898455619812,
               "critic_score": 1.0,
-              "reliability": 0.3848309249571946,
+              "reliability": 0.45480695366859436,
               "passed": false,
               "errors": [
                 "response is missing required text: ['da Vinci']"
@@ -1505,21 +1522,10 @@
             },
             {
               "attempt": 2,
-              "validation_score": 0.0,
-              "similarity": 0.44943641652398214,
-              "critic_score": 1.0,
-              "reliability": 0.3848309249571946,
-              "passed": false,
-              "errors": [
-                "response is missing required text: ['da Vinci']"
-              ]
-            },
-            {
-              "attempt": 3,
               "validation_score": 1.0,
-              "similarity": 1.0,
+              "similarity": 0.9684001207351685,
               "critic_score": 1.0,
-              "reliability": 1.0,
+              "reliability": 0.9905200362205505,
               "passed": true,
               "errors": []
             }
@@ -1534,16 +1540,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7435651364546638,
-          "latency_ms": 6302.825548000044,
+          "final_score": 0.8630168676376343,
+          "latency_ms": 6341.294825999853,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.14521712151554594,
+              "similarity": 0.5433895587921143,
               "critic_score": 1.0,
-              "reliability": 0.7435651364546638,
+              "reliability": 0.8630168676376343,
               "passed": true,
               "errors": []
             }
@@ -1559,7 +1565,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5737.394316000007,
+          "latency_ms": 5949.506331000066,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1583,7 +1589,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5650.068119999958,
+          "latency_ms": 6058.381946000054,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1607,7 +1613,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 6017.62845799999,
+          "latency_ms": 6075.39374299995,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1631,7 +1637,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5873.573230000034,
+          "latency_ms": 6044.376257000067,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1655,7 +1661,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5684.859292999989,
+          "latency_ms": 6058.8181790000135,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1679,7 +1685,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5946.3083320000005,
+          "latency_ms": 6109.5174680000355,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1703,7 +1709,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 6055.7663490000095,
+          "latency_ms": 6328.085139999985,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1727,7 +1733,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5840.17602099999,
+          "latency_ms": 5879.569200000105,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1751,7 +1757,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5896.212463999973,
+          "latency_ms": 6266.3186100000985,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1775,7 +1781,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 6062.071852999963,
+          "latency_ms": 5905.075412000087,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1799,7 +1805,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5782.712595000021,
+          "latency_ms": 5940.810672999987,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1823,7 +1829,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5804.37264799997,
+          "latency_ms": 6187.558208000041,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1847,7 +1853,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5701.828477999981,
+          "latency_ms": 5947.792591000052,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -1866,16 +1872,27 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
           "final_score": 1.0,
-          "latency_ms": 5951.653792999991,
+          "latency_ms": 12562.058054000205,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.9260491132736206,
+              "critic_score": 0.8,
+              "reliability": 0.7028147339820863,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
               "similarity": 1.0,
               "critic_score": 1.0,
@@ -1890,20 +1907,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.9500900916905506,
-          "latency_ms": 5984.807865999926,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9806683182716369,
+          "latency_ms": 12704.970341000035,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.869997501373291,
+              "critic_score": 0.8,
+              "reliability": 0.6859992504119874,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.833633638968502,
+              "similarity": 0.9355610609054565,
               "critic_score": 1.0,
-              "reliability": 0.9500900916905506,
+              "reliability": 0.9806683182716369,
               "passed": true,
               "errors": []
             }
@@ -1914,20 +1942,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.9127891799818821,
-          "latency_ms": 5819.138203000022,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 1.0,
+          "latency_ms": 12522.92763100013,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.8806509971618652,
+              "critic_score": 0.8,
+              "reliability": 0.6891952991485595,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.7092972666062738,
+              "similarity": 1.0,
               "critic_score": 1.0,
-              "reliability": 0.9127891799818821,
+              "reliability": 1.0,
               "passed": true,
               "errors": []
             }
@@ -1942,27 +1981,27 @@
           "recovered": true,
           "attempts": 2,
           "retries_used": 1,
-          "final_score": 0.9428649133840232,
-          "latency_ms": 5985.849951999967,
+          "final_score": 0.9544464707374573,
+          "latency_ms": 13915.772828999934,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 0.0,
-              "similarity": 0.0,
-              "critic_score": null,
-              "reliability": 0.0,
+              "validation_score": 0.5,
+              "similarity": 0.8280738592147827,
+              "critic_score": 1.0,
+              "reliability": 0.7234221577644349,
               "passed": false,
               "errors": [
-                "provider error: HTTPError: 400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+                "response is not valid Python syntax: invalid syntax"
               ]
             },
             {
               "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.8095497112800772,
+              "similarity": 0.8481549024581909,
               "critic_score": 1.0,
-              "reliability": 0.9428649133840232,
+              "reliability": 0.9544464707374573,
               "passed": true,
               "errors": []
             }
@@ -1973,20 +2012,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.823231790854514,
-          "latency_ms": 6276.551452000035,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9694741189479827,
+          "latency_ms": 13260.098822999907,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.879929780960083,
+              "critic_score": 0.8,
+              "reliability": 0.6889789342880248,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.41077263618171345,
+              "similarity": 0.8982470631599426,
               "critic_score": 1.0,
-              "reliability": 0.823231790854514,
+              "reliability": 0.9694741189479827,
               "passed": true,
               "errors": []
             }
@@ -1997,20 +2047,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.9048083483997569,
-          "latency_ms": 5960.507565999933,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9971005856990814,
+          "latency_ms": 12880.810700000211,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.8801572322845459,
+              "critic_score": 0.8,
+              "reliability": 0.6890471696853637,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.6826944946658564,
+              "similarity": 0.9903352856636047,
               "critic_score": 1.0,
-              "reliability": 0.9048083483997569,
+              "reliability": 0.9971005856990814,
               "passed": true,
               "errors": []
             }
@@ -2021,20 +2082,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.8294840256912255,
-          "latency_ms": 6144.187208999938,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 1.0,
+          "latency_ms": 12765.59670100005,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.8046529293060303,
+              "critic_score": 0.8,
+              "reliability": 0.6663958787918092,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.43161341897075156,
+              "similarity": 1.0,
               "critic_score": 1.0,
-              "reliability": 0.8294840256912255,
+              "reliability": 1.0,
               "passed": true,
               "errors": []
             }
@@ -2045,20 +2117,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.9627238918412938,
-          "latency_ms": 5840.2565719999875,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9660198450088501,
+          "latency_ms": 12411.611877000041,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 1.0,
-              "similarity": 0.875746306137646,
+              "validation_score": 0.5,
+              "similarity": 0.8327385187149048,
               "critic_score": 1.0,
-              "reliability": 0.9627238918412938,
+              "reliability": 0.7248215556144715,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
+              "validation_score": 1.0,
+              "similarity": 0.886732816696167,
+              "critic_score": 1.0,
+              "reliability": 0.9660198450088501,
               "passed": true,
               "errors": []
             }
@@ -2069,20 +2152,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.8431255435371794,
-          "latency_ms": 6397.695418000012,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 1.0,
+          "latency_ms": 12746.410805000323,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.9329243898391724,
+              "critic_score": 0.8,
+              "reliability": 0.7048773169517517,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.4770851451239313,
+              "similarity": 1.0,
               "critic_score": 1.0,
-              "reliability": 0.8431255435371794,
+              "reliability": 1.0,
               "passed": true,
               "errors": []
             }
@@ -2093,20 +2187,31 @@
           "category": "code_generation",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": true,
-          "recovered": false,
-          "attempts": 1,
-          "retries_used": 0,
-          "final_score": 0.9686597245214719,
-          "latency_ms": 6013.218383000038,
+          "first_attempt_passed": false,
+          "recovered": true,
+          "attempts": 2,
+          "retries_used": 1,
+          "final_score": 0.9802386999130249,
+          "latency_ms": 12049.414411000043,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
+              "validation_score": 0.5,
+              "similarity": 0.8955187201499939,
+              "critic_score": 0.8,
+              "reliability": 0.6936556160449983,
+              "passed": false,
+              "errors": [
+                "response is not valid Python syntax: invalid syntax"
+              ]
+            },
+            {
+              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.8955324150715727,
+              "similarity": 0.934128999710083,
               "critic_score": 1.0,
-              "reliability": 0.9686597245214719,
+              "reliability": 0.9802386999130249,
               "passed": true,
               "errors": []
             }
@@ -2121,16 +2226,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.806333867837086,
-          "latency_ms": 6093.026371000007,
+          "final_score": 0.9076352596282959,
+          "latency_ms": 6766.467535999936,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.35444622612362026,
-              "critic_score": 1.0,
-              "reliability": 0.806333867837086,
+              "similarity": 0.8587841987609863,
+              "critic_score": 0.8,
+              "reliability": 0.9076352596282959,
               "passed": true,
               "errors": []
             }
@@ -2141,31 +2246,20 @@
           "category": "summarization",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": false,
-          "recovered": true,
-          "attempts": 2,
-          "retries_used": 1,
-          "final_score": 0.7710475071684465,
-          "latency_ms": 12005.848952000008,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.8920302033424377,
+          "latency_ms": 6797.27868499981,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
-              "validation_score": 0.5,
-              "similarity": 0.25390453192346574,
-              "critic_score": 1.0,
-              "reliability": 0.5511713595770398,
-              "passed": false,
-              "errors": [
-                "response is missing required text: ['evaporation']"
-              ]
-            },
-            {
-              "attempt": 2,
               "validation_score": 1.0,
-              "similarity": 0.23682502389482163,
-              "critic_score": 1.0,
-              "reliability": 0.7710475071684465,
+              "similarity": 0.8067673444747925,
+              "critic_score": 0.8,
+              "reliability": 0.8920302033424377,
               "passed": true,
               "errors": []
             }
@@ -2180,16 +2274,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.838851296439612,
-          "latency_ms": 6435.574019000001,
+          "final_score": 0.9255887866020203,
+          "latency_ms": 6695.377508000092,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.4628376547987064,
-              "critic_score": 1.0,
-              "reliability": 0.838851296439612,
+              "similarity": 0.9186292886734009,
+              "critic_score": 0.8,
+              "reliability": 0.9255887866020203,
               "passed": true,
               "errors": []
             }
@@ -2200,49 +2294,20 @@
           "category": "summarization",
           "mode": "harness",
           "passed": true,
-          "first_attempt_passed": false,
-          "recovered": true,
-          "attempts": 4,
-          "retries_used": 3,
-          "final_score": 0.8362949380217677,
-          "latency_ms": 25102.949157000014,
+          "first_attempt_passed": true,
+          "recovered": false,
+          "attempts": 1,
+          "retries_used": 0,
+          "final_score": 0.9106659412384033,
+          "latency_ms": 6509.797544999856,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.23423195227677784,
-              "critic_score": 0.5,
-              "reliability": 0.6452695856830334,
-              "passed": false,
-              "errors": []
-            },
-            {
-              "attempt": 2,
-              "validation_score": 0.5,
-              "similarity": 0.2971597116356378,
+              "similarity": 0.8688864707946777,
               "critic_score": 0.8,
-              "reliability": 0.5141479134906914,
-              "passed": false,
-              "errors": [
-                "response is missing required text: ['health']"
-              ]
-            },
-            {
-              "attempt": 3,
-              "validation_score": 1.0,
-              "similarity": 0.16434455676804186,
-              "critic_score": 0.8,
-              "reliability": 0.6993033670304125,
-              "passed": false,
-              "errors": []
-            },
-            {
-              "attempt": 4,
-              "validation_score": 1.0,
-              "similarity": 0.4543164600725588,
-              "critic_score": 1.0,
-              "reliability": 0.8362949380217677,
+              "reliability": 0.9106659412384033,
               "passed": true,
               "errors": []
             }
@@ -2257,16 +2322,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7767596695134203,
-          "latency_ms": 6487.5632710000555,
+          "final_score": 0.9398199558258057,
+          "latency_ms": 6479.450002000021,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.2558655650447345,
+              "similarity": 0.7993998527526855,
               "critic_score": 1.0,
-              "reliability": 0.7767596695134203,
+              "reliability": 0.9398199558258057,
               "passed": true,
               "errors": []
             }
@@ -2281,16 +2346,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7099932398396229,
-          "latency_ms": 6659.940863999964,
+          "final_score": 0.9060470700263976,
+          "latency_ms": 4212.239780000118,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.1999774661320764,
+              "similarity": 0.8534902334213257,
               "critic_score": 0.8,
-              "reliability": 0.7099932398396229,
+              "reliability": 0.9060470700263976,
               "passed": true,
               "errors": []
             }
@@ -2305,16 +2370,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7745330553253397,
-          "latency_ms": 6591.7117710000075,
+          "final_score": 0.8696214735507966,
+          "latency_ms": 7048.541890000024,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.24844351775113233,
-              "critic_score": 1.0,
-              "reliability": 0.7745330553253397,
+              "similarity": 0.732071578502655,
+              "critic_score": 0.8,
+              "reliability": 0.8696214735507966,
               "passed": true,
               "errors": []
             }
@@ -2329,16 +2394,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7683676145670327,
-          "latency_ms": 6292.8298499999755,
+          "final_score": 0.9271976947784424,
+          "latency_ms": 6775.373769999987,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.22789204855677575,
+              "similarity": 0.7573256492614746,
               "critic_score": 1.0,
-              "reliability": 0.7683676145670327,
+              "reliability": 0.9271976947784424,
               "passed": true,
               "errors": []
             }
@@ -2353,16 +2418,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7071775120461634,
-          "latency_ms": 6311.458409000011,
+          "final_score": 0.9071504414081573,
+          "latency_ms": 6750.188778999927,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.19059170682054433,
+              "similarity": 0.8571681380271912,
               "critic_score": 0.8,
-              "reliability": 0.7071775120461634,
+              "reliability": 0.9071504414081573,
               "passed": true,
               "errors": []
             }
@@ -2378,7 +2443,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5997.1517630000335,
+          "latency_ms": 6202.852760999804,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -2402,7 +2467,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5863.738613999999,
+          "latency_ms": 6213.993153999809,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -2425,16 +2490,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.7757002604301089,
-          "latency_ms": 6352.918110000019,
+          "final_score": 0.8931485176086426,
+          "latency_ms": 7155.613800000083,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.2523342014336961,
+              "similarity": 0.6438283920288086,
               "critic_score": 1.0,
-              "reliability": 0.7757002604301089,
+              "reliability": 0.8931485176086426,
               "passed": true,
               "errors": []
             }
@@ -2450,7 +2515,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 6164.279066999996,
+          "latency_ms": 5957.335679999687,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -2474,7 +2539,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 0.95,
-          "latency_ms": 5981.501328000149,
+          "latency_ms": 6712.783404999982,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -2497,16 +2562,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 1.0,
-          "latency_ms": 6112.816415000111,
+          "final_score": 0.75,
+          "latency_ms": 6557.064425999897,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
               "similarity": 1.0,
-              "critic_score": 1.0,
-              "reliability": 1.0,
+              "critic_score": 0.0,
+              "reliability": 0.75,
               "passed": true,
               "errors": []
             }
@@ -2522,7 +2587,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5889.972928999896,
+          "latency_ms": 5868.24591200002,
           "cache_hit": false,
           "attempts_detail": [
             {
@@ -2545,16 +2610,16 @@
           "recovered": false,
           "attempts": 1,
           "retries_used": 0,
-          "final_score": 0.725373958240441,
-          "latency_ms": 6425.213151999969,
+          "final_score": 0.8150893956422806,
+          "latency_ms": 6591.645715000141,
           "cache_hit": false,
           "attempts_detail": [
             {
               "attempt": 1,
               "validation_score": 1.0,
-              "similarity": 0.0845798608014702,
+              "similarity": 0.38363131880760193,
               "critic_score": 1.0,
-              "reliability": 0.725373958240441,
+              "reliability": 0.8150893956422806,
               "passed": true,
               "errors": []
             }
@@ -2570,7 +2635,7 @@
           "attempts": 1,
           "retries_used": 0,
           "final_score": 1.0,
-          "latency_ms": 5691.3793789999545,
+          "latency_ms": 6119.9791240001105,
           "cache_hit": false,
           "attempts_detail": [
             {

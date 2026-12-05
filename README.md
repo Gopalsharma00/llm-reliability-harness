@@ -160,19 +160,39 @@ export GROQ_API_KEY=<your key>
 .venv/bin/python -m harness.compare results/<run_a>.json results/<run_b>.json
 ```
 
-The table below shows the exact output format. Both columns are MOCK runs
-(offline demo numbers from the scripted mock provider, embeddings backend
-active), included so the shape is visible before any live comparison is
-run; the live commands above replace them with real model columns.
+Live results, 5 December 2026, Groq, embeddings backend
+(sentence-transformers) active in all four runs. Full run files are in
+`results/` (`results_groq_20261205T095335Z.json`,
+`results_groq_20261205T102041Z.json`, `results_groq_20261205T100614Z.json`,
+`results_groq_20261205T101148Z.json`).
 
-| Metric | Mock run, 50 hand written tasks (MOCK) | Mock run, 40 GSM8K tasks (MOCK) |
+On the 50 hand written tasks:
+
+| Metric | groq / openai/gpt-oss-20b | groq / openai/gpt-oss-120b |
 |---|---|---|
-| Baseline success | 58.0% (29/50) | 57.5% (23/40) |
-| Harness success | 100.0% (50/50) | 100.0% (40/40) |
-| Recovered tasks (harness) | 21 of 21 initially failing | 17 of 17 initially failing |
-| Average retries (harness) | 0.52 per task | 0.53 per task |
-| Tasks | 50 | 40 |
+| Baseline success | 96.0% (48/50) | 78.0% (39/50) |
+| Harness success | 98.0% (49/50) | 100.0% (50/50) |
+| Recovered tasks (harness) | 6 of 7 initially failing | 11 of 11 initially failing |
+| Average retries (harness) | 0.18 per task | 0.22 per task |
+| Tasks | 50 | 50 |
 | Similarity backend | sentence-transformers | sentence-transformers |
+
+On the 40 GSM8K problems (`benchmark/tasks_public.json`):
+
+| Metric | groq / openai/gpt-oss-20b | groq / openai/gpt-oss-120b |
+|---|---|---|
+| Baseline success | 97.5% (39/40) | 97.5% (39/40) |
+| Harness success | 100.0% (40/40) | 100.0% (40/40) |
+| Recovered tasks (harness) | 0 of 0 initially failing | 0 of 0 initially failing |
+| Average retries (harness) | 0.00 per task | 0.00 per task |
+| Tasks | 40 | 40 |
+| Similarity backend | sentence-transformers | sentence-transformers |
+
+The 120b baseline is the interesting case: the larger model failed 11 of
+the 50 hand written tasks on first pass, 10 of them the entire code
+generation category (its answers failed the code validator on output
+format), and the harness recovered every one of the 11. GSM8K, by contrast, is near ceiling for both models, so
+it shows little separation.
 
 ## Dashboard
 
