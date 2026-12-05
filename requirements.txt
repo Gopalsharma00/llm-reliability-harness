@@ -2,5 +2,9 @@ requests>=2.31
 scikit-learn>=1.3
 streamlit>=1.30
 pytest>=7.4
-# Optional: sentence-transformers>=2.2  (semantic similarity backend;
-# without it the harness automatically falls back to TF-IDF cosine)
+# Semantic similarity backend (primary): sentence-transformers loads
+# all-MiniLM-L6-v2 and scores with real embeddings. If the package or the
+# model is unavailable, harness/similarity.py falls back automatically to
+# scikit-learn TF-IDF cosine similarity, so this line can be dropped for a
+# lighter install at the cost of similarity quality.
+sentence-transformers>=2.2

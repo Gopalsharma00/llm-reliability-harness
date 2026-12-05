@@ -13,7 +13,10 @@ Force a backend with ``SimilarityScorer(backend="tfidf")`` or
 
 from __future__ import annotations
 
+import logging
 import re
+
+logger = logging.getLogger(__name__)
 
 
 def _normalize(text: str) -> str:
@@ -36,6 +39,7 @@ class SimilarityScorer:
                     raise
                 self._model = None
                 self.backend_name = "tfidf"
+        logger.info("Similarity backend active: %s", self.backend_name)
 
     def score(self, reference: str, response: str) -> float:
         """Return a similarity in [0.0, 1.0]."""

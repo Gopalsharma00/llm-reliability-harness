@@ -274,14 +274,21 @@ class MockProvider(LLMProvider):
         return ProviderResponse(text=text, latency_ms=latency_ms)
 
 
-def make_provider(name: str, tasks: list[dict] | None = None) -> LLMProvider:
+def make_provider(
+    name: str, tasks: list[dict] | None = None, model: str | None = None
+) -> LLMProvider:
     """Factory used by the CLI. A fresh instance is created per run/mode so
-    MockProvider call counts never leak between baseline and harness runs."""
+    MockProvider call counts never leak between baseline and harness runs.
+
+    ``model`` selects the provider's model; when it is None each provider
+    falls back to its environment variable and then its built in default.
+    The mock provider ignores it (it has no model).
+    """
     name = name.lower()
     if name == "mock":
         return MockProvider(script=build_mock_script(tasks or []))
     if name == "groq":
-        return GroqProvider()
+        return GroqProvider(model=model)
     if name == "openrouter":
-        return OpenRouterProvider()
+        return OpenRouterProvider(model=model)
     raise ValueError(f"Unknown provider: {name}")

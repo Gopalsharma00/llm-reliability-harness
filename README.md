@@ -49,9 +49,11 @@ Components, all under `harness/`:
   regex constraints, length constraints, exact match, and Python syntax.
   Each benchmark task carries its own validator config.
 - `similarity.py` - semantic similarity between a response and the reference
-  answer. Pluggable backend: sentence-transformers when installed
-  (`all-MiniLM-L6-v2`), otherwise an automatic fallback to scikit-learn
-  TF-IDF cosine similarity.
+  answer. Pluggable backend: sentence-transformers embeddings
+  (`all-MiniLM-L6-v2`, in `requirements.txt`) are primary; if the package
+  or the model cannot load, it falls back automatically to scikit-learn
+  TF-IDF cosine similarity. Every run records which backend actually ran,
+  in the console output and in the results JSON (`similarity_backend`).
 - `critic.py` - an LLM critic that scores a response against the reference
   with a fixed rubric and returns a 0 to 1 score plus a short critique.
   With the mock provider the critic is deterministic.
@@ -87,6 +89,14 @@ required tokens), summarization with word and keyword constraints, and
 instruction following with format constraints (JSON only output, exact word
 counts, casing, list formats). Every task has a reference answer, and the
 test suite verifies each reference passes its own validators.
+
+`benchmark/tasks_public.json` holds 40 problems taken verbatim from the
+public GSM8K test set (OpenAI's grade school math benchmark), so the
+harness can also be measured on tasks nobody involved in this project
+wrote. Each reference is the dataset's exact final numeric answer, checked
+with tolerance 0. Source, license, and conversion notes are in
+`benchmark/PUBLIC_TASKS.md`. Select it with `--tasks
+benchmark/tasks_public.json`.
 
 ## Setup
 
@@ -127,6 +137,42 @@ export GROQ_API_KEY=<your key>
 OpenRouter works the same way with `OPENROUTER_API_KEY` set and
 `--provider openrouter` (model configurable via `OPENROUTER_MODEL`).
 Results land in `results/` as a timestamped JSON plus `results/latest.json`.
+
+## Model comparison
+
+Any run can name its model with `--model`, and the results JSON records
+the provider, the model, and the similarity backend that actually ran.
+`harness.compare` places two run files side by side on the headline
+numbers: baseline success, harness success, recovered tasks, and average
+retries.
+
+The standard comparison on Groq is the first live run's model,
+`openai/gpt-oss-20b`, against `openai/gpt-oss-120b`, the confirmed second
+model for this project (verified available on the Groq account used here;
+the account does not offer `llama-3.1-8b-instant`):
+
+```bash
+export GROQ_API_KEY=<your key>
+.venv/bin/python -m harness.run_benchmark --mode both --provider groq \
+    --model openai/gpt-oss-20b --fresh-cache
+.venv/bin/python -m harness.run_benchmark --mode both --provider groq \
+    --model openai/gpt-oss-120b --fresh-cache
+.venv/bin/python -m harness.compare results/<run_a>.json results/<run_b>.json
+```
+
+The table below shows the exact output format. Both columns are MOCK runs
+(offline demo numbers from the scripted mock provider, embeddings backend
+active), included so the shape is visible before any live comparison is
+run; the live commands above replace them with real model columns.
+
+| Metric | Mock run, 50 hand written tasks (MOCK) | Mock run, 40 GSM8K tasks (MOCK) |
+|---|---|---|
+| Baseline success | 58.0% (29/50) | 57.5% (23/40) |
+| Harness success | 100.0% (50/50) | 100.0% (40/40) |
+| Recovered tasks (harness) | 21 of 21 initially failing | 17 of 17 initially failing |
+| Average retries (harness) | 0.52 per task | 0.53 per task |
+| Tasks | 50 | 40 |
+| Similarity backend | sentence-transformers | sentence-transformers |
 
 ## Dashboard
 

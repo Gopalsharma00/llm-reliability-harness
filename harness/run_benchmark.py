@@ -2,11 +2,15 @@
 
 Usage:
     python -m harness.run_benchmark --mode baseline|harness|both \
-        --provider mock|groq|openrouter [--fresh-cache] [--no-cache]
+        --provider mock|groq|openrouter [--model MODEL] \
+        [--tasks PATH] [--fresh-cache] [--no-cache]
 
 Writes a timestamped results JSON plus results/latest.json under the
 output directory, and prints a summary per mode. Mock runs are labelled
-as mock in both the JSON and the printed summary.
+as mock in both the JSON and the printed summary. The results JSON
+records the provider, the model, and the similarity backend that
+actually ran, so two runs can be placed side by side with
+``python -m harness.compare``.
 """
 
 from __future__ import annotations
@@ -41,6 +45,12 @@ def main(argv: list[str] | None = None) -> int:
         "--provider", choices=["mock", "groq", "openrouter"], default="mock"
     )
     parser.add_argument(
+        "--model",
+        default=None,
+        help="Model to run on the chosen provider (default: the provider's "
+        "own default, e.g. openai/gpt-oss-120b on Groq for comparisons).",
+    )
+    parser.add_argument(
         "--tasks", type=Path, default=PROJECT_ROOT / "benchmark" / "tasks.json"
     )
     parser.add_argument("--out", type=Path, default=PROJECT_ROOT / "results")
@@ -63,9 +73,11 @@ def main(argv: list[str] | None = None) -> int:
 
     modes = ["baseline", "harness"] if args.mode == "both" else [args.mode]
     scorer = SimilarityScorer()
+    print(f"Similarity backend: {scorer.backend_name}")
     payload: dict = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "provider": args.provider,
+        "model": None,
         "mock": args.provider == "mock",
         "similarity_backend": scorer.backend_name,
         "task_count": len(tasks),
@@ -75,7 +87,8 @@ def main(argv: list[str] | None = None) -> int:
     for mode in modes:
         # A fresh provider per mode keeps MockProvider call counts (and any
         # provider side state) from leaking between baseline and harness.
-        provider = make_provider(args.provider, tasks)
+        provider = make_provider(args.provider, tasks, model=args.model)
+        payload["model"] = getattr(provider, "model", None)
         critic = Critic(provider)
         cache = None
         if mode == "harness" and not args.no_cache:
