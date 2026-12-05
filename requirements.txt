@@ -1,0 +1,6 @@
+requests>=2.31
+scikit-learn>=1.3
+streamlit>=1.30
+pytest>=7.4
+# Optional: sentence-transformers>=2.2  (semantic similarity backend;
+# without it the harness automatically falls back to TF-IDF cosine)

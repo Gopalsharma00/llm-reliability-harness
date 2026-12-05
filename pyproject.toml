@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-reliability-harness"
+version = "0.1.0"
+description = "Agentic LLM reliability harness: deterministic validation, semantic similarity, an LLM critic, retry orchestration with failure feedback, and selective caching of high reliability responses."
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.30"]
+embeddings = ["sentence-transformers>=2.2"]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools]
+packages = ["harness"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

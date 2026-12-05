@@ -1,0 +1,23 @@
+--- baseline mode | provider: groq | LIVE ---
+Tasks:                50
+Success rate:         94.0% (47/50)
+Average reliability:  0.960
+Error recovery rate:  0.0% (0/3 initially failing)
+Average retries:      0.00 per query
+Average latency:      1563.2 ms per task
+Cache hit rate:       0.0% (0 hits)
+Cached latency:       n/a average
+Live latency:         1563.2 ms average
+
+--- harness mode | provider: groq | LIVE ---
+Tasks:                50
+Success rate:         100.0% (50/50)
+Average reliability:  0.906
+Error recovery rate:  100.0% (4/4 initially failing)
+Average retries:      0.14 per query
+Average latency:      6717.7 ms per task
+Cache hit rate:       0.0% (0 hits)
+Cached latency:       n/a average
+Live latency:         6717.7 ms average
+
+Results written to /home/hatch/workspace/llm-reliability-harness/results/results_groq_20261205T074730Z.json
